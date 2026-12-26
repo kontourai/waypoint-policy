@@ -1,0 +1,9 @@
+{
+  "name": "@kontourai/waypoint-policy",
+  "private": true,
+  "version": "0.4.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": "./src/policy.mjs",
+  "scripts": { "test": "node --test tests/policy.test.mjs" }
+}
